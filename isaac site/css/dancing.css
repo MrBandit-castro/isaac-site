@@ -1,0 +1,32 @@
+/* dancing.css */
+
+/* Контейнер для танцующих Айзеков */
+#dance-floor {
+  display: flex;
+  flex-wrap: wrap;        /* WebP переходят на новую строку, если много */
+  justify-content: center; /* горизонтальный центр */
+  align-items: center;     /* вертикальный центр внутри контейнера */
+  gap: 15px;              /* отступ между изображениями */
+  padding: 20px;
+  min-height: 50vh;        /* занимает половину высоты экрана */
+}
+
+/* Сам WebP */
+#dance-floor img {
+  width: 150px;            /* размер изображения */
+  height: auto;
+  border-radius: 10px;     /* скругление для красоты */
+  box-shadow: 0 0 10px rgba(255,255,255,0.5); /* лёгкая подсветка */
+}
+
+/* Центрируем dance-floor по вертикали на странице */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* вертикальный центр всего контента */
+  align-items: center;      /* горизонтальный центр */
+  background-color: #111;   /* тёмный фон для контраста */
+  color: #fff;
+  margin: 0;
+  min-height: 100vh;
+}

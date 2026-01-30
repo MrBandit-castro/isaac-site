@@ -1,0 +1,73 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f0f0f;
+  color: #eaeaea;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== ШАПКА ===== */
+header {
+  background: #1b1b1b;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+nav a {
+  color: #7dd3fc;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== ОСНОВА ===== */
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+/* ===== ПОИСК И ФИЛЬТР ===== */
+input,
+select {
+  padding: 8px;
+  background: #1f1f1f;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+/* ===== КАРТОЧКИ ===== */
+article {
+  background: #1c1c1c;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+article img {
+  width: 120px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ===== ПОДВАЛ ===== */
+footer {
+  background: #1b1b1b;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}

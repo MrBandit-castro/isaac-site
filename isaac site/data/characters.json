@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Isaac",
+    "type": "Base",
+    "description": "Главный герой игры. Начинает с обычным здоровьем и может получить предмет D6 после разблокировки.",
+    "unlock": "Доступен по умолчанию; D6 открывается после победы над Isaac как ???",
+    "stats": {"hp":"3 красных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"1.0"},
+    "startingItems":["1 Bomb","The D6 (после разблокировки)"],
+    "image":"images/characters/isaac.webp"
+  },
+  {
+    "name": "Magdalene",
+    "type": "Base",
+    "description": "Медлительный, но выносливый персонаж. Активный предмет Yum Heart восстанавливает здоровье.",
+    "unlock": "Иметь 7+ красных сердец одновременно",
+    "stats":{"hp":"4 красных сердца","damage":"3.5","speed":"0.85","range":"5.0","luck":"0"},
+    "startingItems":["Yum Heart"],
+    "image":"images/characters/magdalene.webp"
+  },
+  {
+    "name": "Cain",
+    "type": "Base",
+    "description": "Быстрый персонаж с повышенным уроном и удачей. Начинает с ключом и Lucky Foot.",
+    "unlock": "Набрать 55+ монет одновременно",
+    "stats":{"hp":"2 красных сердца","damage":"4.2","speed":"1.3","range":"4.5","luck":"0"},
+    "startingItems":["1 Key","Lucky Foot"],
+    "image":"images/characters/cain.webp"
+  },
+  {
+    "name": "Judas",
+    "type": "Base",
+    "description": "Высокий урон с Book of Belial, но низкое здоровье.",
+    "unlock": "Победить Satan впервые",
+    "stats":{"hp":"1 красное сердце","damage":"4.72","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Book of Belial"],
+    "image":"images/characters/judas.webp"
+  },
+  {
+    "name": "??? (Blue Baby)",
+    "type": "Base",
+    "description": "Начинает с душевными сердцами, не может получать красные сердца. Активный предмет The Poop.",
+    "unlock": "Победить Mom’s Heart 10 раз",
+    "stats":{"hp":"3 душевых сердца","damage":"3.5","speed":"1.1","range":"6.5","luck":"0"},
+    "startingItems":["The Poop"],
+    "image":"images/characters/blue_baby.webp"
+  },
+  {
+    "name": "Eve",
+    "type": "Base",
+    "description": "Становится сильнее при низком здоровье благодаря Whore of Babylon.",
+    "unlock": "Не подбирать сердца 2 этажа подряд",
+    "stats":{"hp":"2 красных сердца","damage":"3.5","speed":"1.0","range":"5.0","luck":"0"},
+    "startingItems":["Whore of Babylon"],
+    "image":"images/characters/eve.webp"
+  },
+  {
+    "name": "Samson",
+    "type": "Base",
+    "description": "Урон увеличивается при получении урона благодаря Bloody Lust.",
+    "unlock": "Не получать урон 2 этажа подряд",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.1","range":"5.0","luck":"0"},
+    "startingItems":["Bloody Lust"],
+    "image":"images/characters/samson.webp"
+  },
+  {
+    "name": "Azazel",
+    "type": "Base",
+    "description": "Начинает с 3 черными сердцами, летает и стреляет коротким лучом Brimstone.",
+    "unlock": "Совершить 3 сделки с дьяволом",
+    "stats":{"hp":"3 черных сердца","damage":"5.5","speed":"1.25","range":"4.5","luck":"0"},
+    "startingItems":["The Fool Card","Flight","Brimstone Beam"],
+    "image":"images/characters/azazel.webp"
+  },
+  {
+    "name": "Lazarus",
+    "type": "Base",
+    "description": "После смерти возрождается как Lazarus’ Risen с усиленными характеристиками.",
+    "unlock": "Достигнуть 4+ душевых/черных сердец",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.0","range":"4.5","luck":"0"},
+    "startingItems":["Random Pill","Extra Life"],
+    "image":"images/characters/lazarus.webp"
+  },
+  {
+    "name": "Eden",
+    "type": "Base",
+    "description": "Статы и стартовые предметы случайны при каждом пробеге.",
+    "unlock": "Победить Mom’s Heart/It Lives",
+    "stats":{"hp":"случайно","damage":"случайно","speed":"случайно","range":"случайно","luck":"случайно"},
+    "startingItems":["Random Items"],
+    "image":"images/characters/eden.webp"
+
+},
+  {
+    "name": "Lilith",
+    "type": "Base",
+    "description": "Начинает с Incubus; стреляет вместе с ним. Может призывать Familiar.",
+    "unlock": "Победить Mom’s Heart 10 раз",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Incubus","Box of Friends (не всегда)"],
+    "image":"images/characters/lilith.webp"
+  },
+  {
+    "name": "The Lost",
+    "type": "Base",
+    "description": "Не имеет здоровья, один удар = смерть. Имеет Eternal D6 и Flight.",
+    "unlock": "Умереть в комнате жертв с Missing Poster",
+    "stats":{"hp":"нет здоровья","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Eternal D6","Flight","Spectral Tears"],
+    "image":"images/characters/the_lost.webp"
+  },
+  {
+    "name": "Keeper",
+    "type": "DLC",
+    "description": "Здоровье только монетами; стреляет четырьмя слезами одновременно.",
+    "unlock": "Победить Ultra Greedier как Azazel (DLC)",
+    "stats":{"hp":"2 монетных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["1 Bomb"],
+    "image":"images/characters/keeper.webp"
+  },
+  {
+    "name": "Apollyon",
+    "type": "DLC",
+    "description": "Превращает предметы комнаты в личные скарабеев и атакует ими.",
+    "unlock": "DLC Repentance условия разблокировки",
+    "stats":{"hp":"2 красных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Abyss"],
+    "image":"images/characters/apollyon.webp"
+  },
+  {
+    "name": "The Forgotten",
+    "type": "DLC",
+    "description": "Два тела: скелет и телепортируемая копия; разные способности.",
+    "unlock": "DLC Repentance условия разблокировки",
+    "stats":{"hp":"3 души","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Bone Club"],
+    "image":"images/characters/the_forgotten.webp"
+  },
+  {
+    "name": "Bethany",
+    "type": "DLC",
+    "description": "Зависит от Blood Charges для использования активных предметов.",
+    "unlock": "DLC Repentance условия разблокировки",
+    "stats":{"hp":"3 души","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Lemegeton","Blood Charges"],
+    "image":"images/characters/bethany.webp"
+  },
+  {
+    "name": "Jacob & Esau",
+    "type": "DLC",
+    "description": "Два персонажа в одной игре: управление двойное, каждый имеет свои слезы.",
+    "unlock": "DLC Repentance условия разблокировки",
+    "stats":{"hp":"суммарно 3+ сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["None"],
+    "image":"images/characters/jacob_esau.webp"
+  },
+  {
+    "name": "Tainted Isaac",
+    "type": "Tainted",
+    "description": "Альтернативная версия Isaac: уникальная механика и стартовые предметы.",
+    "unlock": "Победить Mega Satan с обычным Isaac",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["D6 (если разблокирован)"],
+    "image":"images/characters/tainted_isaac.webp"
+  },
+  {
+    "name": "Tainted Magdalene",
+    "type": "Tainted",
+    "description": "Альтернатива Magdalene с уникальными эффектами от здоровья и предметов.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"4 красных сердца","damage":"3.5","speed":"0.85","range":"5.0","luck":"0"},
+    "startingItems":["Yum Heart"],
+    "image":"images/characters/tainted_magdalene.webp"
+  },
+  {
+    "name": "Tainted Cain",
+    "type": "Tainted",
+    "description": "Альтернативный Cain с уникальной скоростью и стартовыми предметами.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"2 красных сердца","damage":"4.2","speed":"1.3","range":"4.5","luck":"0"},
+    "startingItems":["Lucky Foot","Key"],
+    "image":"images/characters/tainted_cain.webp"
+  },
+  {
+    "name": "Tainted Judas",
+
+"type": "Tainted",
+    "description": "Альтернатива Judas, начинает с Book of Belial и уникальными характеристиками.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"1 красное сердце","damage":"4.72","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Book of Belial"],
+    "image":"images/characters/tainted_judas.webp"
+  },
+  {
+    "name": "Tainted ??? (Blue Baby)",
+    "type": "Tainted",
+    "description": "Tainted версия Blue Baby с уникальными эффектами.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 душевых сердца","damage":"3.5","speed":"1.1","range":"6.5","luck":"0"},
+    "startingItems":["The Poop"],
+    "image":"images/characters/tainted_blue_baby.webp"
+  },
+  {
+    "name": "Tainted Eve",
+    "type": "Tainted",
+    "description": "Альтернативная Eve с измененной механикой Whore of Babylon.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"2 красных сердца","damage":"3.5","speed":"1.0","range":"5.0","luck":"0"},
+    "startingItems":["Whore of Babylon"],
+    "image":"images/characters/tainted_eve.webp"
+  },
+  {
+    "name": "Tainted Samson",
+    "type": "Tainted",
+    "description": "Альтернативная версия Samson, усиливается при получении урона.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.1","range":"5.0","luck":"0"},
+    "startingItems":["Bloody Lust"],
+    "image":"images/characters/tainted_samson.webp"
+  },
+  {
+    "name": "Tainted Azazel",
+    "type": "Tainted",
+    "description": "Летает, короткий Brimstone, уникальная стартовая комбинация.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 черных сердца","damage":"5.5","speed":"1.25","range":"4.5","luck":"0"},
+    "startingItems":["Flight","Brimstone Beam"],
+    "image":"images/characters/tainted_azazel.webp"
+  },
+  {
+    "name": "Tainted Lazarus",
+    "type": "Tainted",
+    "description": "После смерти превращается в улучшенную версию с уникальными эффектами.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.0","range":"4.5","luck":"0"},
+    "startingItems":["Extra Life","Random Pill"],
+    "image":"images/characters/tainted_lazarus.webp"
+  },
+  {
+    "name": "Tainted Eden",
+    "type": "Tainted",
+    "description": "Статы и стартовые предметы случайны, альтернативная механика Eden.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"случайно","damage":"случайно","speed":"случайно","range":"случайно","luck":"случайно"},
+    "startingItems":["Random Items"],
+    "image":"images/characters/tainted_eden.webp"
+  },
+  {
+    "name": "Tainted Lilith",
+    "type": "Tainted",
+    "description": "Альтернатива Lilith с измененной механикой Incubus и стартовыми предметами.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 красных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Incubus"],
+    "image":"images/characters/tainted_lilith.webp"
+  },
+  {
+    "name": "Tainted Keeper",
+    "type": "Tainted",
+    "description": "Альтернатива Keeper, уникальные монетные сердца и стартовые предметы.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"2 монетных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["1 Bomb"],
+    "image":"images/characters/tainted_keeper.webp"
+  },
+  {
+    "name": "Tainted Apollyon",
+    "type": "Tainted",
+    "description": "Альтернативная версия Apollyon с измененными эффектами предметов.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"2 красных сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Abyss"],
+    "image":"images/characters/tainted_apollyon.webp"
+  },
+  {
+    "name": "Tainted The Forgotten",
+    "type": "Tainted",
+    "description": "Два тела с измененными способностями и стартовыми предметами.",
+
+"unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 души","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Bone Club"],
+    "image":"images/characters/tainted_forgotten.webp"
+  },
+  {
+    "name": "Tainted Bethany",
+    "type": "Tainted",
+    "description": "Зависит от Blood Charges для активных предметов; альтернативная механика.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"3 души","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["Lemegeton","Blood Charges"],
+    "image":"images/characters/tainted_bethany.webp"
+  },
+  {
+    "name": "Corrupted Jacob",
+    "type": "Tainted",
+    "description": "Альтернативная версия Jacob & Esau с уникальными эффектами и стартовыми предметами.",
+    "unlock": "Tainted Unlock условия",
+    "stats":{"hp":"суммарно 3+ сердца","damage":"3.5","speed":"1.0","range":"6.5","luck":"0"},
+    "startingItems":["None"],
+    "image":"images/characters/tainted_jacob_esau.webp"
+  }
+]

@@ -1,0 +1,13 @@
+/* background.css */
+
+/* Общий фон для всего сайта */
+body {
+  background-image: url('../images/backgrounds/isaac_fone.jpg');
+  background-size: cover;       /* растянуть на весь экран */
+  background-position: center;  /* центрирование */
+  background-repeat: no-repeat; /* не повторять */
+  background-attachment: fixed; /* фон фиксирован при скролле */
+  color: #fff;                  /* текст контрастный */
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+}
